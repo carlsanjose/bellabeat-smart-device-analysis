@@ -47,7 +47,7 @@ FitBit Fitness Tracker Data; 30 consenting Fitbit users, in two exports covering
 - A few very active users account for most high-activity outliers. They look like genuine heavy users, not errors.
 - Zero-calorie days cluster on the first and last days of each export (4/12 and 5/12), which suggests incomplete days.
 - **Outlier treatment:** kept genuine heavy users and excluded zero-calorie days
-- **Overlapping exports:** used SQL to check for duplicates, removed overlapped records completely.
+- **Overlapping exports:** used SQL to check for duplicates, merged exact duplicates.
 
 ## Key findings
  
@@ -68,6 +68,7 @@ FitBit Fitness Tracker Data; 30 consenting Fitbit users, in two exports covering
 | Over 10,000 | 373.4 | 90.3% |
 
 ![Sleep vs activity](images/sleep_vs_activity.png)
+![Average daily step count](images/daily_steps.png)
 
 ## Recommendations for Bellabeat Time
  
